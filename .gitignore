@@ -1,0 +1,22 @@
+# Archivos de compilación GBDK
+*.o
+*.lst
+*.map
+*.noi
+*.sym
+*.asm
+*.ihx
+*.cdb
+*.omf
+
+# Partidas guardadas de emuladores
+*.sav
+
+# El ROM compilado
+*.gb
+
+# Copias internas de lanzamiento (privadas)
+COPY.md
+
+# macOS
+.DS_Store
